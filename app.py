@@ -85,8 +85,15 @@ MONTH_ORDER = [
     "July", "August", "September", "October", "November", "December",
 ]
 
-df_raw = load_data("data/netflix_movies_detailed_up_to_2025.csv", "data/netflix_tv_shows_detailed_up_to_2025.csv")
+from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "Data"
+
+df_raw = load_data(
+    DATA_DIR / "netflix_movies_detailed_up_to_2025.csv",
+    DATA_DIR / "netflix_tv_shows_detailed_up_to_2025.csv"
+)
 
 # --------------------------------------------------------------------------------------
 # Sidebar -filters
