@@ -2,7 +2,7 @@
 
 Exploratory Data Analysis of Netflix Movies and TV Shows using Python, Pandas and Plotly — now with an interactive Streamlit dashboard on top.
 
-**🚀 Live dashboard:** https://netflix-content-analysis.streamlit.app/
+**🚀 Live dashboard:** https://netflix-content-analysis-koushik.streamlit.app/
 
 ---
 
